@@ -1,0 +1,548 @@
+{
+  "role": "production",
+  "business": {
+    "description": "BUSINESS REQUEST: JOINT PRODUCTION AND DELIVERY PLANNING\n\nPlan the production and delivery of the 20 customer orders in the accompanying instance.json. The manufacturer and the delivery company share one objective: minimize total operating cost while meeting production, vehicle and finished-goods storage constraints. Total demand is 144 units across 52 positive order-product requirements. Use the supplied order release times, customer due dates, quantities and locations without changing them.\n\nProduction operations\nThere are three product-specific workshops: water, oil and powder. Each product passes through two ordered processing stages, with two eligible machines at each stage. An order is separated by product among the workshops. Each positive order-product requirement is indivisible, but requirements for the same product from different customer orders may share a production batch. Batch membership is maintained across the two stages. Select the machine and processing order for each batch at each stage. Respect the selected machine's batch capacity, order release times, stage precedence and non-overlapping machine use. Calculate batch duration from the machine's fixed processing time plus its unit processing time multiplied by batch quantity. Include both machine operating costs and batch setup costs.\n\nFinished-goods storage and complete-order readiness\nA finished product occupies warehouse capacity from its final processing completion until pickup of its customer order. The warehouse can hold 70 units. A customer order becomes ready only when all its required products are complete. Warehouse capacity is measured in physical units. The holding charge is 30 cost units per positive order-product requirement per hour of finished-goods waiting; this charge is not multiplied by the quantity of that requirement. Use this stated accounting convention consistently in both local evaluation and joint cost calculation.\n\nDelivery operations\nThree vehicles have capacities of 12, 12 and 20 units and speeds of 20, 20 and 25 km/h. Their per-trip fixed costs are 50, 50 and 90 cost units, and their distance costs are 1.2, 1.2 and 1.0 cost units/km. Each trip starts at the depot at (0, 0), visits its assigned customers and returns to the depot. A vehicle can undertake another trip only after it returns. A customer order must be delivered as a whole. Several complete orders may share a trip when capacity permits; departure must wait until every product for every order in that trip is ready. Decide trip membership, vehicle assignment, customer visit order and departure time jointly with production completion times.\n\nDue dates and planning horizon\nCustomer due dates are soft. Charge tardiness using the order's supplied penalty per unit per hour multiplied by total order quantity and the positive difference between arrival time and due date. All production completions and vehicle departures must lie within the 60-hour planning horizon. Travel to the customer and return to the depot may finish after this horizon. Times are measured in hours and distances in kilometres; travel uses the supplied customer coordinates and vehicle speeds.\n\nRequired planning service\nFrom this business request and its structured operating data, configure executable local production and delivery optimization services using the available reviewed scheduling components. Report the interpreted model, selected components and validation results. Reuse the approved services during coordination: each service must accept the current common coupling-variable targets, multipliers and penalty parameter, and return its local schedule, coupling response, cost and search report. Continue joint optimization until the declared numerical convergence conditions hold and the resulting joint schedule passes operational checks. Save the original interpretations, executable service code, per-iteration decisions and measured outcomes in English.",
+    "instance": {
+      "name": "synthetic_n20_s20261017",
+      "time_unit": "hour",
+      "distance_unit": "km",
+      "data_origin": "Seeded synthetic experiment",
+      "horizon": 60,
+      "depot": [
+        0,
+        0
+      ],
+      "warehouse_capacity": 70,
+      "storage_cost_per_line_hour": 30,
+      "time_scale": 16.0,
+      "cost_scale": 4000,
+      "orders": [
+        {
+          "id": "O001",
+          "release": 0,
+          "due": 10.095,
+          "penalty_per_unit_hour": 40,
+          "location": [
+            14.95,
+            -1.32
+          ],
+          "quantities": {
+            "water": 4,
+            "oil": 0,
+            "powder": 3
+          }
+        },
+        {
+          "id": "O002",
+          "release": 2,
+          "due": 15.715,
+          "penalty_per_unit_hour": 60,
+          "location": [
+            -2.74,
+            15.97
+          ],
+          "quantities": {
+            "water": 1,
+            "oil": 2,
+            "powder": 3
+          }
+        },
+        {
+          "id": "O003",
+          "release": 2,
+          "due": 12.206,
+          "penalty_per_unit_hour": 60,
+          "location": [
+            -21.36,
+            3.13
+          ],
+          "quantities": {
+            "water": 2,
+            "oil": 1,
+            "powder": 3
+          }
+        },
+        {
+          "id": "O004",
+          "release": 2,
+          "due": 17.677,
+          "penalty_per_unit_hour": 40,
+          "location": [
+            -1.41,
+            -22.35
+          ],
+          "quantities": {
+            "water": 2,
+            "oil": 3,
+            "powder": 3
+          }
+        },
+        {
+          "id": "O005",
+          "release": 0,
+          "due": 18.532,
+          "penalty_per_unit_hour": 40,
+          "location": [
+            10.2,
+            -0.55
+          ],
+          "quantities": {
+            "water": 2,
+            "oil": 3,
+            "powder": 4
+          }
+        },
+        {
+          "id": "O006",
+          "release": 0,
+          "due": 19.705,
+          "penalty_per_unit_hour": 40,
+          "location": [
+            -0.65,
+            12.89
+          ],
+          "quantities": {
+            "water": 4,
+            "oil": 4,
+            "powder": 4
+          }
+        },
+        {
+          "id": "O007",
+          "release": 0,
+          "due": 20.794,
+          "penalty_per_unit_hour": 60,
+          "location": [
+            -15.86,
+            0.05
+          ],
+          "quantities": {
+            "water": 3,
+            "oil": 1,
+            "powder": 3
+          }
+        },
+        {
+          "id": "O008",
+          "release": 0,
+          "due": 18.493,
+          "penalty_per_unit_hour": 40,
+          "location": [
+            -0.05,
+            -10.42
+          ],
+          "quantities": {
+            "water": 4,
+            "oil": 0,
+            "powder": 0
+          }
+        },
+        {
+          "id": "O009",
+          "release": 0,
+          "due": 18.882,
+          "penalty_per_unit_hour": 60,
+          "location": [
+            16.57,
+            -2.86
+          ],
+          "quantities": {
+            "water": 2,
+            "oil": 4,
+            "powder": 1
+          }
+        },
+        {
+          "id": "O010",
+          "release": 0,
+          "due": 22.599,
+          "penalty_per_unit_hour": 20,
+          "location": [
+            1.3,
+            15.97
+          ],
+          "quantities": {
+            "water": 0,
+            "oil": 0,
+            "powder": 2
+          }
+        },
+        {
+          "id": "O011",
+          "release": 2,
+          "due": 23.545,
+          "penalty_per_unit_hour": 40,
+          "location": [
+            -9.95,
+            -0.31
+          ],
+          "quantities": {
+            "water": 0,
+            "oil": 3,
+            "powder": 3
+          }
+        },
+        {
+          "id": "O012",
+          "release": 2,
+          "due": 24.735,
+          "penalty_per_unit_hour": 60,
+          "location": [
+            0.98,
+            -8.27
+          ],
+          "quantities": {
+            "water": 3,
+            "oil": 3,
+            "powder": 1
+          }
+        },
+        {
+          "id": "O013",
+          "release": 0,
+          "due": 25.363,
+          "penalty_per_unit_hour": 60,
+          "location": [
+            10.2,
+            -1.13
+          ],
+          "quantities": {
+            "water": 4,
+            "oil": 3,
+            "powder": 1
+          }
+        },
+        {
+          "id": "O014",
+          "release": 2,
+          "due": 28.231,
+          "penalty_per_unit_hour": 60,
+          "location": [
+            -0.84,
+            19.52
+          ],
+          "quantities": {
+            "water": 4,
+            "oil": 1,
+            "powder": 1
+          }
+        },
+        {
+          "id": "O015",
+          "release": 1,
+          "due": 24.824,
+          "penalty_per_unit_hour": 40,
+          "location": [
+            -15.59,
+            -0.27
+          ],
+          "quantities": {
+            "water": 2,
+            "oil": 1,
+            "powder": 3
+          }
+        },
+        {
+          "id": "O016",
+          "release": 2,
+          "due": 31.337,
+          "penalty_per_unit_hour": 60,
+          "location": [
+            -0.24,
+            -14.82
+          ],
+          "quantities": {
+            "water": 4,
+            "oil": 0,
+            "powder": 3
+          }
+        },
+        {
+          "id": "O017",
+          "release": 1,
+          "due": 27.962,
+          "penalty_per_unit_hour": 40,
+          "location": [
+            15.91,
+            -3.16
+          ],
+          "quantities": {
+            "water": 1,
+            "oil": 4,
+            "powder": 3
+          }
+        },
+        {
+          "id": "O018",
+          "release": 0,
+          "due": 32.153,
+          "penalty_per_unit_hour": 40,
+          "location": [
+            -0.17,
+            17.11
+          ],
+          "quantities": {
+            "water": 3,
+            "oil": 0,
+            "powder": 2
+          }
+        },
+        {
+          "id": "O019",
+          "release": 2,
+          "due": 30.767,
+          "penalty_per_unit_hour": 60,
+          "location": [
+            -9.91,
+            -0.04
+          ],
+          "quantities": {
+            "water": 4,
+            "oil": 4,
+            "powder": 4
+          }
+        },
+        {
+          "id": "O020",
+          "release": 0,
+          "due": 35.948,
+          "penalty_per_unit_hour": 40,
+          "location": [
+            1.76,
+            -23.23
+          ],
+          "quantities": {
+            "water": 4,
+            "oil": 3,
+            "powder": 4
+          }
+        }
+      ],
+      "workshops": [
+        {
+          "product": "water",
+          "stages": [
+            [
+              {
+                "id": "W_mix_small",
+                "capacity": 8,
+                "fixed_time": 1.6,
+                "unit_time": 0.0,
+                "hour_cost": 65,
+                "setup_cost": 40
+              },
+              {
+                "id": "W_mix_large",
+                "capacity": 12,
+                "fixed_time": 2.1,
+                "unit_time": 0.0,
+                "hour_cost": 50,
+                "setup_cost": 55
+              }
+            ],
+            [
+              {
+                "id": "W_fill_1",
+                "capacity": 1000,
+                "fixed_time": 0.0,
+                "unit_time": 0.12,
+                "hour_cost": 40,
+                "setup_cost": 8
+              },
+              {
+                "id": "W_fill_2",
+                "capacity": 1000,
+                "fixed_time": 0.0,
+                "unit_time": 0.09,
+                "hour_cost": 60,
+                "setup_cost": 15
+              }
+            ]
+          ]
+        },
+        {
+          "product": "oil",
+          "stages": [
+            [
+              {
+                "id": "O_mix_small",
+                "capacity": 8,
+                "fixed_time": 1.8,
+                "unit_time": 0.0,
+                "hour_cost": 65,
+                "setup_cost": 40
+              },
+              {
+                "id": "O_mix_large",
+                "capacity": 12,
+                "fixed_time": 2.3,
+                "unit_time": 0.0,
+                "hour_cost": 50,
+                "setup_cost": 55
+              }
+            ],
+            [
+              {
+                "id": "O_fill_1",
+                "capacity": 1000,
+                "fixed_time": 0.0,
+                "unit_time": 0.12,
+                "hour_cost": 40,
+                "setup_cost": 8
+              },
+              {
+                "id": "O_fill_2",
+                "capacity": 1000,
+                "fixed_time": 0.0,
+                "unit_time": 0.09,
+                "hour_cost": 60,
+                "setup_cost": 15
+              }
+            ]
+          ]
+        },
+        {
+          "product": "powder",
+          "stages": [
+            [
+              {
+                "id": "P_mix_small",
+                "capacity": 8,
+                "fixed_time": 2.0,
+                "unit_time": 0.0,
+                "hour_cost": 65,
+                "setup_cost": 40
+              },
+              {
+                "id": "P_mix_large",
+                "capacity": 12,
+                "fixed_time": 2.5,
+                "unit_time": 0.0,
+                "hour_cost": 50,
+                "setup_cost": 55
+              }
+            ],
+            [
+              {
+                "id": "P_fill_1",
+                "capacity": 1000,
+                "fixed_time": 0.0,
+                "unit_time": 0.12,
+                "hour_cost": 40,
+                "setup_cost": 8
+              },
+              {
+                "id": "P_fill_2",
+                "capacity": 1000,
+                "fixed_time": 0.0,
+                "unit_time": 0.09,
+                "hour_cost": 60,
+                "setup_cost": 15
+              }
+            ]
+          ]
+        }
+      ],
+      "vehicles": [
+        {
+          "id": "V01",
+          "capacity": 12,
+          "speed": 20,
+          "rental_per_trip": 50,
+          "cost_per_distance": 1.2
+        },
+        {
+          "id": "V02",
+          "capacity": 12,
+          "speed": 20,
+          "rental_per_trip": 50,
+          "cost_per_distance": 1.2
+        },
+        {
+          "id": "V03",
+          "capacity": 20,
+          "speed": 25,
+          "rental_per_trip": 90,
+          "cost_per_distance": 1.0
+        }
+      ]
+    },
+    "requirements": {
+      "due_date_policy": "soft_tardiness"
+    }
+  },
+  "supported_model": {
+    "schema": "batch_pd_v1",
+    "time_unit": "hour",
+    "distance_unit": "km",
+    "coupling_variables": [
+      "product_completion",
+      "order_pickup"
+    ],
+    "storage_basis": "line_hour",
+    "inventory_interval": "product_completion_to_order_pickup",
+    "warehouse_capacity_basis": "product_quantity",
+    "due_date_policy": "soft_tardiness",
+    "planning_horizon_policy": "production_completion_and_delivery_departure_only",
+    "order_line_policy": "indivisible_by_product",
+    "constraints": [
+      "product_line_coverage",
+      "batch_capacity",
+      "machine_eligibility",
+      "processing_duration",
+      "machine_nonoverlap",
+      "nonnegative_time",
+      "stage_precedence",
+      "release_time",
+      "production_horizon",
+      "order_integrity",
+      "delivery_order_coverage",
+      "loading_readiness",
+      "vehicle_capacity",
+      "vehicle_reuse",
+      "travel_time_consistency",
+      "delivery_departure_horizon",
+      "warehouse_capacity"
+    ]
+  },
+  "response_schema": {
+    "status": "ready | needs_information | unsupported",
+    "supported_model": {
+      "schema": "batch_pd_v1",
+      "time_unit": "hour",
+      "distance_unit": "km",
+      "coupling_variables": [
+        "product_completion",
+        "order_pickup"
+      ],
+      "storage_basis": "line_hour",
+      "inventory_interval": "product_completion_to_order_pickup",
+      "warehouse_capacity_basis": "product_quantity",
+      "due_date_policy": "soft_tardiness",
+      "planning_horizon_policy": "production_completion_and_delivery_departure_only",
+      "order_line_policy": "indivisible_by_product",
+      "constraints": [
+        "product_line_coverage",
+        "batch_capacity",
+        "machine_eligibility",
+        "processing_duration",
+        "machine_nonoverlap",
+        "nonnegative_time",
+        "stage_precedence",
+        "release_time",
+        "production_horizon",
+        "order_integrity",
+        "delivery_order_coverage",
+        "loading_readiness",
+        "vehicle_capacity",
+        "vehicle_reuse",
+        "travel_time_consistency",
+        "delivery_departure_horizon",
+        "warehouse_capacity"
+      ]
+    },
+    "interpretation": "English explanation",
+    "missing_fields": [],
+    "unsupported_requirements": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "local_service_bundle_v1",
+  "status": "released",
+  "business_sha256": "6706e44c0e3d79fa01a55ed7ebcf54ba63df7a5f3153ea8247ae4b2077977249",
+  "instance_sha256": "18bf44c3f368883cd71dbbe46519dcc30feee9ab03e721d77600d5d1eb1c68f0",
+  "kernel_sha256": {
+    "operations.py": "b5893748f992bb86a55f6ea69a042d847e03bddcd34524f0b0796bd18c918a38",
+    "services.py": "a659488dfd9c05785831063f0a75ebe25b1d608d898efa5f9fe775859e0556aa",
+    "bootstrap.py": "f6f9c91b43d9ab58b60b140f16d06067a32d643968cc35b2025288abf2f1ae23"
+  },
+  "services": {
+    "production": {
+      "build_id": "e4d26784cf9077f5e0a0351962311621aeacea7091c03800f57f8dd5eb74fddb",
+      "adapter_file": "production_adapter.py",
+      "adapter_sha256": "6a6b6b689ee77674c499c208f51a19e46a48583ac843f4c83d303e9fbd06be86",
+      "model_sha256": "90aa5b42aeeca94f1becea7726ef176ced9a67cd30959196ba8c82e60bb7e0aa",
+      "spec_sha256": "5fe070cf555b7a10af01175a0d47165d6cb8c836ac08a3eca6fe174bb01d70ab"
+    },
+    "delivery": {
+      "build_id": "d7192a153382b12393316d8978cae7ea6eb54aec884d2ecbb1681ad98e9de5d4",
+      "adapter_file": "delivery_adapter.py",
+      "adapter_sha256": "571309a274478367991bb56ebdcfab94aa00abcad705857d04dc967d3050cd06",
+      "model_sha256": "294dad75ec26b72cf91ab8213446cf5d7d6bc8df5a5d6ff4462145d15f524542",
+      "spec_sha256": "25fcd3cbe0b93f663b18c45beabbcbb969036cb4f50e782469d820f64e802dd6"
+    }
+  },
+  "llm_generated_solver_kernel": false,
+  "bundle_fingerprint": "fa46df34036880d9d62695f9f88826b1538d70923474d31952ba0a32fdacf77e",
+  "schedule_validation_sha256": "2fc62fb4fdd234f2960acbaca4d12f3489881b28d8f77ab5cc83c09f7a238f3f"
+}

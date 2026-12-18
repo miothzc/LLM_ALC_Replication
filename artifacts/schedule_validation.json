@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "time_tolerance_hours": 1e-05,
+  "warehouse_peak": 35.0,
+  "recomputed_cost": 6694.261733361973,
+  "cost_error": 0.0,
+  "solver_seed": 21,
+  "local_evaluation_budget_per_service": 160,
+  "actual_local_evaluations": 321
+}

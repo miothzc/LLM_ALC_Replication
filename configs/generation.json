@@ -1,0 +1,180 @@
+{
+  "resources": {
+    "time_unit": "hour",
+    "distance_unit": "km",
+    "depot": [
+      0,
+      0
+    ],
+    "storage_cost_per_line_hour": 30,
+    "workshops": [
+      {
+        "product": "water",
+        "stages": [
+          [
+            {
+              "id": "W_mix_small",
+              "capacity": 8,
+              "fixed_time": 1.6,
+              "unit_time": 0,
+              "hour_cost": 65,
+              "setup_cost": 40
+            },
+            {
+              "id": "W_mix_large",
+              "capacity": 12,
+              "fixed_time": 2.1,
+              "unit_time": 0,
+              "hour_cost": 50,
+              "setup_cost": 55
+            }
+          ],
+          [
+            {
+              "id": "W_fill_1",
+              "capacity": 1000,
+              "fixed_time": 0,
+              "unit_time": 0.12,
+              "hour_cost": 40,
+              "setup_cost": 8
+            },
+            {
+              "id": "W_fill_2",
+              "capacity": 1000,
+              "fixed_time": 0,
+              "unit_time": 0.09,
+              "hour_cost": 60,
+              "setup_cost": 15
+            }
+          ]
+        ]
+      },
+      {
+        "product": "oil",
+        "stages": [
+          [
+            {
+              "id": "O_mix_small",
+              "capacity": 8,
+              "fixed_time": 1.8,
+              "unit_time": 0,
+              "hour_cost": 65,
+              "setup_cost": 40
+            },
+            {
+              "id": "O_mix_large",
+              "capacity": 12,
+              "fixed_time": 2.3,
+              "unit_time": 0,
+              "hour_cost": 50,
+              "setup_cost": 55
+            }
+          ],
+          [
+            {
+              "id": "O_fill_1",
+              "capacity": 1000,
+              "fixed_time": 0,
+              "unit_time": 0.12,
+              "hour_cost": 40,
+              "setup_cost": 8
+            },
+            {
+              "id": "O_fill_2",
+              "capacity": 1000,
+              "fixed_time": 0,
+              "unit_time": 0.09,
+              "hour_cost": 60,
+              "setup_cost": 15
+            }
+          ]
+        ]
+      },
+      {
+        "product": "powder",
+        "stages": [
+          [
+            {
+              "id": "P_mix_small",
+              "capacity": 8,
+              "fixed_time": 2,
+              "unit_time": 0,
+              "hour_cost": 65,
+              "setup_cost": 40
+            },
+            {
+              "id": "P_mix_large",
+              "capacity": 12,
+              "fixed_time": 2.5,
+              "unit_time": 0,
+              "hour_cost": 50,
+              "setup_cost": 55
+            }
+          ],
+          [
+            {
+              "id": "P_fill_1",
+              "capacity": 1000,
+              "fixed_time": 0,
+              "unit_time": 0.12,
+              "hour_cost": 40,
+              "setup_cost": 8
+            },
+            {
+              "id": "P_fill_2",
+              "capacity": 1000,
+              "fixed_time": 0,
+              "unit_time": 0.09,
+              "hour_cost": 60,
+              "setup_cost": 15
+            }
+          ]
+        ]
+      }
+    ],
+    "vehicles": [
+      {
+        "id": "small_1",
+        "capacity": 12,
+        "speed": 20,
+        "rental_per_trip": 50,
+        "cost_per_distance": 1.2
+      },
+      {
+        "id": "small_2",
+        "capacity": 12,
+        "speed": 20,
+        "rental_per_trip": 50,
+        "cost_per_distance": 1.2
+      },
+      {
+        "id": "large_1",
+        "capacity": 20,
+        "speed": 25,
+        "rental_per_trip": 90,
+        "cost_per_distance": 1.0
+      }
+    ],
+    "warehouse_capacity": 70,
+    "time_scale": 16.0
+  },
+  "rules": {
+    "positive_quantity_distribution": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "nonzero_probability": 0.85,
+    "release_window_factor": 0.5,
+    "due_slack_hours": [
+      5.0,
+      10.0
+    ],
+    "tardiness_rate_values": [
+      20,
+      40,
+      60
+    ]
+  }
+}

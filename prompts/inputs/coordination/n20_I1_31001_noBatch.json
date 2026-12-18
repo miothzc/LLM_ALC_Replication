@@ -1,0 +1,1634 @@
+{
+  "action_catalog": {
+    "keep": "Continue the local GA and ALNS with unchanged controls and warm starts.",
+    "kit_sync": "Seed later completion of early products for selected orders, up to four hours, then solve the local augmented objective.",
+    "urgent_split": "Seed separate or earlier delivery of selected orders; route capacity and vehicle reuse remain enforced.",
+    "route_merge": "Seed delivery consolidation by spatial quadrant and two-hour readiness bands, then evaluate all costs and constraints.",
+    "rho_up": "Double the penalty within its declared bounds and rescale both scaled multipliers to preserve lambda.",
+    "rho_down": "Halve the penalty within its declared bounds and rescale both scaled multipliers to preserve lambda."
+  },
+  "local_service_binding": {
+    "schema": "coordination_service_binding_v1",
+    "mode": "built_in_reviewed_components",
+    "structure_stage": "Production GA and delivery ALNS",
+    "timing_stage": "Two local quadratic programs on the selected fixed structure"
+  },
+  "contract": {
+    "time_scale": 16.0,
+    "cost_scale": 4000,
+    "coupling_dimension": 77,
+    "score_weight": 20.0,
+    "coupling_tolerance_hours": 0.01,
+    "structural_rho_bounds": [
+      20.0,
+      10000.0
+    ],
+    "timing_rho_bounds": [
+      1500.0,
+      6000.0
+    ]
+  },
+  "round": 1,
+  "phase": "structure",
+  "allowed_actions": [
+    "keep",
+    "kit_sync",
+    "urgent_split",
+    "route_merge",
+    "rho_up"
+  ],
+  "rho": 20.0,
+  "remaining_rho_changes": 12,
+  "business_report": {
+    "features": {
+      "own_kit_wait": 33.83715992433647,
+      "other_kit_wait": 0.0,
+      "vehicle_wait": 18.347756428984795,
+      "tardiness_cost": 67.7875756608681,
+      "warehouse_ratio": 0.5571428571428572,
+      "trip_count": 20,
+      "base_production_cost": 3065.3999999999996,
+      "physical_cost": 7684.2690169372,
+      "coupling_rms_hours": 0.6580762926193165,
+      "coupling_max_hours": 2.9306353514326684,
+      "mean_own_kit_wait_hours": 0.5936343846374819,
+      "mean_other_kit_wait_hours": 0.0
+    },
+    "metric_units": {
+      "own_kit_wait": "product-line-hours",
+      "other_kit_wait": "order-hours",
+      "vehicle_wait": "order-hours"
+    },
+    "top_orders": {
+      "own_kit_wait": [
+        {
+          "order_id": "O008",
+          "due": 15.83303213100346,
+          "location": [
+            -20.054220211848975,
+            3.5484127768284686
+          ],
+          "quantity": 6,
+          "ready": 13.188367374491575,
+          "pickup": 13.188367374491575,
+          "own_kit_wait": 3.5956831740286557,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O014",
+          "due": 16.837319340480633,
+          "location": [
+            0.18469798185788902,
+            -13.410369094662288
+          ],
+          "quantity": 8,
+          "ready": 13.188367374491575,
+          "pickup": 14.474738638658438,
+          "own_kit_wait": 3.5956831740286557,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 1.2863712641668634,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O005",
+          "due": 14.75200890078196,
+          "location": [
+            8.52769247824076,
+            1.092149520189215
+          ],
+          "quantity": 10,
+          "ready": 10.688367374491575,
+          "pickup": 10.688367374491575,
+          "own_kit_wait": 3.3626775899476797,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O006",
+          "due": 13.208780430633437,
+          "location": [
+            8.771251542131669,
+            0.7012611303709448
+          ],
+          "quantity": 6,
+          "ready": 10.688367374491575,
+          "pickup": 10.688367374491575,
+          "own_kit_wait": 3.3626775899476797,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O001",
+          "due": 7.854472791702242,
+          "location": [
+            8.329929814144375,
+            0.41582638950592915
+          ],
+          "quantity": 8,
+          "ready": 7.898356315274864,
+          "pickup": 7.898356315274864,
+          "own_kit_wait": 2.302655471514255,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.37749561518749264,
+          "tardiness_cost": 60.39929842999882
+        },
+        {
+          "order_id": "O002",
+          "due": 8.476403919905515,
+          "location": [
+            0.2847203226356422,
+            12.481239668426577
+          ],
+          "quantity": 8,
+          "ready": 7.898356315274864,
+          "pickup": 7.898356315274864,
+          "own_kit_wait": 2.302655471514255,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.04617673269293299,
+          "tardiness_cost": 7.388277230869278
+        }
+      ],
+      "other_kit_wait": [
+        {
+          "order_id": "O001",
+          "due": 7.854472791702242,
+          "location": [
+            8.329929814144375,
+            0.41582638950592915
+          ],
+          "quantity": 8,
+          "ready": 7.898356315274864,
+          "pickup": 7.898356315274864,
+          "own_kit_wait": 2.302655471514255,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.37749561518749264,
+          "tardiness_cost": 60.39929842999882
+        },
+        {
+          "order_id": "O002",
+          "due": 8.476403919905515,
+          "location": [
+            0.2847203226356422,
+            12.481239668426577
+          ],
+          "quantity": 8,
+          "ready": 7.898356315274864,
+          "pickup": 7.898356315274864,
+          "own_kit_wait": 2.302655471514255,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.04617673269293299,
+          "tardiness_cost": 7.388277230869278
+        },
+        {
+          "order_id": "O003",
+          "due": 12.078580271214458,
+          "location": [
+            -16.15131878993834,
+            -2.13521601324918
+          ],
+          "quantity": 5,
+          "ready": 7.898356315274864,
+          "pickup": 7.898356315274864,
+          "own_kit_wait": 2.302655471514255,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O004",
+          "due": 10.81853839101016,
+          "location": [
+            -3.585287609315559,
+            -18.720976065239803
+          ],
+          "quantity": 9,
+          "ready": 7.898356315274864,
+          "pickup": 8.565580498504605,
+          "own_kit_wait": 2.302655471514255,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.6672241832297416,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O005",
+          "due": 14.75200890078196,
+          "location": [
+            8.52769247824076,
+            1.092149520189215
+          ],
+          "quantity": 10,
+          "ready": 10.688367374491575,
+          "pickup": 10.688367374491575,
+          "own_kit_wait": 3.3626775899476797,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O006",
+          "due": 13.208780430633437,
+          "location": [
+            8.771251542131669,
+            0.7012611303709448
+          ],
+          "quantity": 6,
+          "ready": 10.688367374491575,
+          "pickup": 10.688367374491575,
+          "own_kit_wait": 3.3626775899476797,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        }
+      ],
+      "vehicle_wait": [
+        {
+          "order_id": "O019",
+          "due": 19.177990813738397,
+          "location": [
+            -1.5409791750870845,
+            -23.727438717305336
+          ],
+          "quantity": 4,
+          "ready": 13.548367374491574,
+          "pickup": 16.479002725924243,
+          "own_kit_wait": 1.175683174028654,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 2.9306353514326684,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O020",
+          "due": 18.36412781406557,
+          "location": [
+            12.260041592665612,
+            0.007543062598153255
+          ],
+          "quantity": 6,
+          "ready": 13.188367374491575,
+          "pickup": 15.618624928914643,
+          "own_kit_wait": 1.1756831740286557,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 2.4302575544230685,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O018",
+          "due": 21.16068149265014,
+          "location": [
+            -1.6864268017839708,
+            -14.840439391273188
+          ],
+          "quantity": 5,
+          "ready": 13.548367374491574,
+          "pickup": 15.815902732271057,
+          "own_kit_wait": 0.052666530730967054,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 2.267535357779483,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O015",
+          "due": 15.155406267245958,
+          "location": [
+            8.006930704439315,
+            1.488880661501773
+          ],
+          "quantity": 5,
+          "ready": 10.715700843760608,
+          "pickup": 12.454531393551681,
+          "own_kit_wait": 0.18467799775477722,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 1.7388305497910732,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O017",
+          "due": 18.534284330608198,
+          "location": [
+            -20.6283735447414,
+            2.3973466876634535
+          ],
+          "quantity": 4,
+          "ready": 13.188367374491575,
+          "pickup": 14.817625819876033,
+          "own_kit_wait": 1.1756831740286557,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 1.6292584453844583,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O012",
+          "due": 14.779675161999409,
+          "location": [
+            -0.6930822474073605,
+            22.89568089515622
+          ],
+          "quantity": 10,
+          "ready": 10.715700843760608,
+          "pickup": 12.245721271505142,
+          "own_kit_wait": 1.144677997754778,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 1.5300204277445335,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        }
+      ],
+      "tardiness_cost": [
+        {
+          "order_id": "O001",
+          "due": 7.854472791702242,
+          "location": [
+            8.329929814144375,
+            0.41582638950592915
+          ],
+          "quantity": 8,
+          "ready": 7.898356315274864,
+          "pickup": 7.898356315274864,
+          "own_kit_wait": 2.302655471514255,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.37749561518749264,
+          "tardiness_cost": 60.39929842999882
+        },
+        {
+          "order_id": "O002",
+          "due": 8.476403919905515,
+          "location": [
+            0.2847203226356422,
+            12.481239668426577
+          ],
+          "quantity": 8,
+          "ready": 7.898356315274864,
+          "pickup": 7.898356315274864,
+          "own_kit_wait": 2.302655471514255,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.04617673269293299,
+          "tardiness_cost": 7.388277230869278
+        },
+        {
+          "order_id": "O003",
+          "due": 12.078580271214458,
+          "location": [
+            -16.15131878993834,
+            -2.13521601324918
+          ],
+          "quantity": 5,
+          "ready": 7.898356315274864,
+          "pickup": 7.898356315274864,
+          "own_kit_wait": 2.302655471514255,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O004",
+          "due": 10.81853839101016,
+          "location": [
+            -3.585287609315559,
+            -18.720976065239803
+          ],
+          "quantity": 9,
+          "ready": 7.898356315274864,
+          "pickup": 8.565580498504605,
+          "own_kit_wait": 2.302655471514255,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.6672241832297416,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O005",
+          "due": 14.75200890078196,
+          "location": [
+            8.52769247824076,
+            1.092149520189215
+          ],
+          "quantity": 10,
+          "ready": 10.688367374491575,
+          "pickup": 10.688367374491575,
+          "own_kit_wait": 3.3626775899476797,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        },
+        {
+          "order_id": "O006",
+          "due": 13.208780430633437,
+          "location": [
+            8.771251542131669,
+            0.7012611303709448
+          ],
+          "quantity": 6,
+          "ready": 10.688367374491575,
+          "pickup": 10.688367374491575,
+          "own_kit_wait": 3.3626775899476797,
+          "other_kit_wait": 0.0,
+          "vehicle_wait": 0.0,
+          "lateness_hours": 0.0,
+          "tardiness_cost": 0.0
+        }
+      ]
+    },
+    "all_orders": [
+      {
+        "order_id": "O001",
+        "due": 7.854472791702242,
+        "location": [
+          8.329929814144375,
+          0.41582638950592915
+        ],
+        "quantity": 8,
+        "ready": 7.898356315274864,
+        "pickup": 7.898356315274864,
+        "own_kit_wait": 2.302655471514255,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.0,
+        "lateness_hours": 0.37749561518749264,
+        "tardiness_cost": 60.39929842999882
+      },
+      {
+        "order_id": "O002",
+        "due": 8.476403919905515,
+        "location": [
+          0.2847203226356422,
+          12.481239668426577
+        ],
+        "quantity": 8,
+        "ready": 7.898356315274864,
+        "pickup": 7.898356315274864,
+        "own_kit_wait": 2.302655471514255,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.0,
+        "lateness_hours": 0.04617673269293299,
+        "tardiness_cost": 7.388277230869278
+      },
+      {
+        "order_id": "O003",
+        "due": 12.078580271214458,
+        "location": [
+          -16.15131878993834,
+          -2.13521601324918
+        ],
+        "quantity": 5,
+        "ready": 7.898356315274864,
+        "pickup": 7.898356315274864,
+        "own_kit_wait": 2.302655471514255,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.0,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O004",
+        "due": 10.81853839101016,
+        "location": [
+          -3.585287609315559,
+          -18.720976065239803
+        ],
+        "quantity": 9,
+        "ready": 7.898356315274864,
+        "pickup": 8.565580498504605,
+        "own_kit_wait": 2.302655471514255,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.6672241832297416,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O005",
+        "due": 14.75200890078196,
+        "location": [
+          8.52769247824076,
+          1.092149520189215
+        ],
+        "quantity": 10,
+        "ready": 10.688367374491575,
+        "pickup": 10.688367374491575,
+        "own_kit_wait": 3.3626775899476797,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.0,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O006",
+        "due": 13.208780430633437,
+        "location": [
+          8.771251542131669,
+          0.7012611303709448
+        ],
+        "quantity": 6,
+        "ready": 10.688367374491575,
+        "pickup": 10.688367374491575,
+        "own_kit_wait": 3.3626775899476797,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.0,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O007",
+        "due": 14.590261159069907,
+        "location": [
+          15.569765889408664,
+          -0.34279177840261754
+        ],
+        "quantity": 4,
+        "ready": 10.688367374491575,
+        "pickup": 10.688367374491575,
+        "own_kit_wait": 2.2726665307309677,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.0,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O008",
+        "due": 15.83303213100346,
+        "location": [
+          -20.054220211848975,
+          3.5484127768284686
+        ],
+        "quantity": 6,
+        "ready": 13.188367374491575,
+        "pickup": 13.188367374491575,
+        "own_kit_wait": 3.5956831740286557,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.0,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O009",
+        "due": 15.183449901318506,
+        "location": [
+          0.9609652372374081,
+          13.44540877431599
+        ],
+        "quantity": 4,
+        "ready": 10.715700843760608,
+        "pickup": 11.376154921120998,
+        "own_kit_wait": 0.1573445284857442,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.6604540773603897,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O010",
+        "due": 15.489206206928207,
+        "location": [
+          18.580155141212977,
+          -3.7550122973981925
+        ],
+        "quantity": 6,
+        "ready": 10.715700843760608,
+        "pickup": 11.568291352959696,
+        "own_kit_wait": 0.18467799775477722,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.8525905091990875,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O011",
+        "due": 12.661583772382045,
+        "location": [
+          0.8334985434810647,
+          13.190955393992164
+        ],
+        "quantity": 7,
+        "ready": 8.415700843760607,
+        "pickup": 9.146804989922032,
+        "own_kit_wait": 1.5546890569714868,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.7311041461614245,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O012",
+        "due": 14.779675161999409,
+        "location": [
+          -0.6930822474073605,
+          22.89568089515622
+        ],
+        "quantity": 10,
+        "ready": 10.715700843760608,
+        "pickup": 12.245721271505142,
+        "own_kit_wait": 1.144677997754778,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 1.5300204277445335,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O013",
+        "due": 16.937072605131355,
+        "location": [
+          -0.2037275976382537,
+          10.10662159045874
+        ],
+        "quantity": 8,
+        "ready": 13.188367374491575,
+        "pickup": 13.463871165115213,
+        "own_kit_wait": 1.1756831740286557,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 0.27550379062363817,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O014",
+        "due": 16.837319340480633,
+        "location": [
+          0.18469798185788902,
+          -13.410369094662288
+        ],
+        "quantity": 8,
+        "ready": 13.188367374491575,
+        "pickup": 14.474738638658438,
+        "own_kit_wait": 3.5956831740286557,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 1.2863712641668634,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O015",
+        "due": 15.155406267245958,
+        "location": [
+          8.006930704439315,
+          1.488880661501773
+        ],
+        "quantity": 5,
+        "ready": 10.715700843760608,
+        "pickup": 12.454531393551681,
+        "own_kit_wait": 0.18467799775477722,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 1.7388305497910732,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O016",
+        "due": 18.942009544227112,
+        "location": [
+          -1.028029150939484,
+          -10.773932618735042
+        ],
+        "quantity": 10,
+        "ready": 13.188367374491575,
+        "pickup": 14.536338146179938,
+        "own_kit_wait": 0.4556831740286551,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 1.347970771688363,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O017",
+        "due": 18.534284330608198,
+        "location": [
+          -20.6283735447414,
+          2.3973466876634535
+        ],
+        "quantity": 4,
+        "ready": 13.188367374491575,
+        "pickup": 14.817625819876033,
+        "own_kit_wait": 1.1756831740286557,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 1.6292584453844583,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O018",
+        "due": 21.16068149265014,
+        "location": [
+          -1.6864268017839708,
+          -14.840439391273188
+        ],
+        "quantity": 5,
+        "ready": 13.548367374491574,
+        "pickup": 15.815902732271057,
+        "own_kit_wait": 0.052666530730967054,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 2.267535357779483,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O019",
+        "due": 19.177990813738397,
+        "location": [
+          -1.5409791750870845,
+          -23.727438717305336
+        ],
+        "quantity": 4,
+        "ready": 13.548367374491574,
+        "pickup": 16.479002725924243,
+        "own_kit_wait": 1.175683174028654,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 2.9306353514326684,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      },
+      {
+        "order_id": "O020",
+        "due": 18.36412781406557,
+        "location": [
+          12.260041592665612,
+          0.007543062598153255
+        ],
+        "quantity": 6,
+        "ready": 13.188367374491575,
+        "pickup": 15.618624928914643,
+        "own_kit_wait": 1.1756831740286557,
+        "other_kit_wait": 0.0,
+        "vehicle_wait": 2.4302575544230685,
+        "lateness_hours": 0.0,
+        "tardiness_cost": 0.0
+      }
+    ],
+    "merge_opportunities": {
+      "route_merge": true,
+      "batch_merge_orders": []
+    }
+  },
+  "reference_trials": [
+    {
+      "source": "reference_1",
+      "action": "keep",
+      "focus": [],
+      "seed": 32001,
+      "evaluations": 320,
+      "local_qp_calls": 0,
+      "score": 2.109772446669539,
+      "gap": 3.343301882163635,
+      "rms": 1.0113788990078352,
+      "normalized_violation": 0.0,
+      "local_valid": true,
+      "error": null,
+      "physical_cost": 8119.437512503688,
+      "physical_feasible": true
+    },
+    {
+      "source": "reference_2",
+      "action": "keep",
+      "focus": [],
+      "seed": 32002,
+      "evaluations": 320,
+      "local_qp_calls": 0,
+      "score": 1.9151712648429344,
+      "gap": 2.503301882163635,
+      "rms": 0.7828052166331092,
+      "normalized_violation": 0.0,
+      "local_valid": true,
+      "error": null,
+      "physical_cost": 7469.190057125485,
+      "physical_feasible": true
+    },
+    {
+      "source": "reference_3",
+      "action": "keep",
+      "focus": [],
+      "seed": 32003,
+      "evaluations": 320,
+      "local_qp_calls": 0,
+      "score": 1.9631754639891477,
+      "gap": 3.5227768024077317,
+      "rms": 0.7593106394468138,
+      "normalized_violation": 0.0,
+      "local_valid": true,
+      "error": null,
+      "physical_cost": 7672.529153713737,
+      "physical_feasible": true
+    }
+  ],
+  "paired_reference": {
+    "action": "keep",
+    "focus": [],
+    "seed": 32003,
+    "evaluations": 320,
+    "local_qp_calls": 0,
+    "score": 1.9631754639891477,
+    "gap": 3.5227768024077317,
+    "rms": 0.7593106394468138,
+    "normalized_violation": 0.0,
+    "local_valid": true,
+    "error": null,
+    "physical_cost": 7672.529153713737,
+    "physical_feasible": true
+  },
+  "rule_proposal": null,
+  "rule_trial": null,
+  "history": {
+    "columns": [
+      "round",
+      "phase"
+    ],
+    "indicators": [],
+    "latest_complete": [],
+    "accepted_nonkeep": [],
+    "unsuccessful_trials": []
+  },
+  "local_search_reports": {
+    "p": {
+      "algorithm": "enterprise batch production GA",
+      "evaluations": 160,
+      "budget": 160,
+      "seed": 31001,
+      "best_merit_trace": [
+        [
+          1,
+          3.085100416762344
+        ],
+        [
+          2,
+          3.085100416762344
+        ],
+        [
+          3,
+          3.085100416762344
+        ],
+        [
+          4,
+          1.099353995494836
+        ],
+        [
+          5,
+          1.0528537415648713
+        ],
+        [
+          6,
+          1.0528537415648713
+        ],
+        [
+          7,
+          1.0528537415648713
+        ],
+        [
+          8,
+          1.0528537415648713
+        ],
+        [
+          9,
+          1.0528537415648713
+        ],
+        [
+          10,
+          1.0528537415648713
+        ],
+        [
+          11,
+          1.0528537415648713
+        ],
+        [
+          12,
+          1.0528537415648713
+        ],
+        [
+          13,
+          1.0528537415648713
+        ],
+        [
+          14,
+          1.0528537415648713
+        ],
+        [
+          15,
+          1.0528537415648713
+        ],
+        [
+          16,
+          1.0528537415648713
+        ],
+        [
+          17,
+          1.0528537415648713
+        ],
+        [
+          18,
+          1.0528537415648713
+        ],
+        [
+          19,
+          1.0528537415648713
+        ],
+        [
+          20,
+          1.0528537415648713
+        ],
+        [
+          21,
+          1.0528537415648713
+        ],
+        [
+          22,
+          1.0528537415648713
+        ],
+        [
+          23,
+          1.0528537415648713
+        ],
+        [
+          24,
+          1.0528537415648713
+        ],
+        [
+          25,
+          1.0528537415648713
+        ],
+        [
+          26,
+          1.0528537415648713
+        ],
+        [
+          27,
+          1.0528537415648713
+        ],
+        [
+          28,
+          1.0520637436039069
+        ],
+        [
+          29,
+          1.0520637436039069
+        ],
+        [
+          30,
+          1.0520637436039069
+        ],
+        [
+          31,
+          1.0520637436039069
+        ],
+        [
+          32,
+          1.0520637436039069
+        ],
+        [
+          33,
+          1.0520637436039069
+        ],
+        [
+          34,
+          1.0520637436039069
+        ],
+        [
+          35,
+          1.0520637436039069
+        ],
+        [
+          36,
+          1.0520637436039069
+        ],
+        [
+          37,
+          1.0520637436039069
+        ],
+        [
+          38,
+          1.0520637436039069
+        ],
+        [
+          39,
+          1.0520637436039069
+        ],
+        [
+          40,
+          1.0520637436039069
+        ],
+        [
+          41,
+          1.0520637436039069
+        ],
+        [
+          42,
+          1.0520637436039069
+        ],
+        [
+          43,
+          1.0520637436039069
+        ],
+        [
+          44,
+          1.0520637436039069
+        ],
+        [
+          45,
+          1.0520637436039069
+        ],
+        [
+          46,
+          1.0453544703863005
+        ],
+        [
+          47,
+          1.0453544703863005
+        ],
+        [
+          48,
+          1.0453544703863005
+        ],
+        [
+          49,
+          1.0453544703863005
+        ],
+        [
+          50,
+          1.0453544703863005
+        ],
+        [
+          51,
+          1.0290533760145921
+        ],
+        [
+          52,
+          1.0290533760145921
+        ],
+        [
+          53,
+          1.0290533760145921
+        ],
+        [
+          54,
+          1.0290533760145921
+        ],
+        [
+          55,
+          1.0290533760145921
+        ],
+        [
+          56,
+          1.0290533760145921
+        ],
+        [
+          57,
+          1.0290533760145921
+        ],
+        [
+          58,
+          1.0290533760145921
+        ],
+        [
+          59,
+          1.0290533760145921
+        ],
+        [
+          60,
+          1.0290533760145921
+        ],
+        [
+          61,
+          1.0290533760145921
+        ],
+        [
+          62,
+          1.0290533760145921
+        ],
+        [
+          63,
+          1.0290533760145921
+        ],
+        [
+          64,
+          1.0290533760145921
+        ],
+        [
+          65,
+          1.0290533760145921
+        ],
+        [
+          66,
+          1.0290533760145921
+        ],
+        [
+          67,
+          1.0290533760145921
+        ],
+        [
+          68,
+          1.0290533760145921
+        ],
+        [
+          69,
+          1.0290533760145921
+        ],
+        [
+          70,
+          1.0290533760145921
+        ],
+        [
+          71,
+          1.0290533760145921
+        ],
+        [
+          72,
+          1.0290533760145921
+        ],
+        [
+          73,
+          1.0290533760145921
+        ],
+        [
+          74,
+          1.0290533760145921
+        ],
+        [
+          75,
+          1.0290533760145921
+        ],
+        [
+          76,
+          1.0290533760145921
+        ],
+        [
+          77,
+          1.0290533760145921
+        ],
+        [
+          78,
+          1.0290533760145921
+        ],
+        [
+          79,
+          1.0290533760145921
+        ],
+        [
+          80,
+          1.0290533760145921
+        ],
+        [
+          81,
+          1.0290533760145921
+        ],
+        [
+          82,
+          1.0290533760145921
+        ],
+        [
+          83,
+          1.0290533760145921
+        ],
+        [
+          84,
+          1.0290533760145921
+        ],
+        [
+          85,
+          1.0290533760145921
+        ],
+        [
+          86,
+          1.0290533760145921
+        ],
+        [
+          87,
+          1.0290533760145921
+        ],
+        [
+          88,
+          1.0290533760145921
+        ],
+        [
+          89,
+          1.0290533760145921
+        ],
+        [
+          90,
+          1.0290533760145921
+        ],
+        [
+          91,
+          1.0290533760145921
+        ],
+        [
+          92,
+          1.0290533760145921
+        ],
+        [
+          93,
+          1.0290533760145921
+        ],
+        [
+          94,
+          1.0290533760145921
+        ],
+        [
+          95,
+          1.0290533760145921
+        ],
+        [
+          96,
+          1.0290533760145921
+        ],
+        [
+          97,
+          1.0290533760145921
+        ],
+        [
+          98,
+          1.0290533760145921
+        ],
+        [
+          99,
+          1.0290533760145921
+        ],
+        [
+          100,
+          1.0290533760145921
+        ],
+        [
+          101,
+          1.0290533760145921
+        ],
+        [
+          102,
+          1.0290533760145921
+        ],
+        [
+          103,
+          1.0290533760145921
+        ],
+        [
+          104,
+          1.0290533760145921
+        ],
+        [
+          105,
+          1.0290533760145921
+        ],
+        [
+          106,
+          1.0290533760145921
+        ],
+        [
+          107,
+          1.0290533760145921
+        ],
+        [
+          108,
+          1.0290533760145921
+        ],
+        [
+          109,
+          1.0290533760145921
+        ],
+        [
+          110,
+          1.0290533760145921
+        ],
+        [
+          111,
+          1.0290533760145921
+        ],
+        [
+          112,
+          1.0290533760145921
+        ],
+        [
+          113,
+          1.0201286994325236
+        ],
+        [
+          114,
+          1.0201286994325236
+        ],
+        [
+          115,
+          1.0201286994325236
+        ],
+        [
+          116,
+          1.0201286994325236
+        ],
+        [
+          117,
+          1.0201286994325236
+        ],
+        [
+          118,
+          1.0201286994325236
+        ],
+        [
+          119,
+          1.0201286994325236
+        ],
+        [
+          120,
+          1.0201286994325236
+        ],
+        [
+          121,
+          1.0201286994325236
+        ],
+        [
+          122,
+          1.0201286994325236
+        ],
+        [
+          123,
+          1.0201286994325236
+        ],
+        [
+          124,
+          1.0201286994325236
+        ],
+        [
+          125,
+          1.0201286994325236
+        ],
+        [
+          126,
+          1.0201286994325236
+        ],
+        [
+          127,
+          1.0201286994325236
+        ],
+        [
+          128,
+          1.0201286994325236
+        ],
+        [
+          129,
+          1.0201286994325236
+        ],
+        [
+          130,
+          1.0201286994325236
+        ],
+        [
+          131,
+          1.0201286994325236
+        ],
+        [
+          132,
+          1.0201286994325236
+        ],
+        [
+          133,
+          1.0201286994325236
+        ],
+        [
+          134,
+          1.0201286994325236
+        ],
+        [
+          135,
+          1.0201286994325236
+        ],
+        [
+          136,
+          1.0201286994325236
+        ],
+        [
+          137,
+          1.0201286994325236
+        ],
+        [
+          138,
+          1.0201286994325236
+        ],
+        [
+          139,
+          1.0201286994325236
+        ],
+        [
+          140,
+          1.0201286994325236
+        ],
+        [
+          141,
+          1.0201286994325236
+        ],
+        [
+          142,
+          1.0201286994325236
+        ],
+        [
+          143,
+          1.0201286994325236
+        ],
+        [
+          144,
+          1.0201286994325236
+        ],
+        [
+          145,
+          1.0201286994325236
+        ],
+        [
+          146,
+          1.0201286994325236
+        ],
+        [
+          147,
+          1.0201286994325236
+        ],
+        [
+          148,
+          1.0201286994325236
+        ],
+        [
+          149,
+          1.0201286994325236
+        ],
+        [
+          150,
+          1.0201286994325236
+        ],
+        [
+          151,
+          1.0201286994325236
+        ],
+        [
+          152,
+          1.0201286994325236
+        ],
+        [
+          153,
+          1.0201286994325236
+        ],
+        [
+          154,
+          1.0201286994325236
+        ],
+        [
+          155,
+          1.0201286994325236
+        ],
+        [
+          156,
+          1.0201286994325236
+        ],
+        [
+          157,
+          1.0201286994325236
+        ],
+        [
+          158,
+          1.0201286994325236
+        ],
+        [
+          159,
+          1.0201286994325236
+        ],
+        [
+          160,
+          1.0201286994325236
+        ]
+      ],
+      "valid_candidates": 160,
+      "unique_candidates": 146,
+      "warm_merit_recomputed": 3.085100416762344,
+      "merit": 1.0201286994325236,
+      "global_certificate": false
+    },
+    "d": {
+      "algorithm": "deterministic singleton bootstrap repair",
+      "evaluations": 1,
+      "budget": 2,
+      "selected_construction": "ready_time_earliest_vehicle",
+      "warehouse_peak": 39.0,
+      "candidate_errors": [],
+      "global_certificate": false
+    }
+  },
+  "experience_memory": {
+    "schema_version": "experience_v1",
+    "language": "en",
+    "origin": "empty",
+    "training_run_ids": [],
+    "rules": []
+  },
+  "ablation": "full",
+  "evidence_catalog": [
+    {
+      "path": "/rho",
+      "value": 20.0
+    },
+    {
+      "path": "/business_report/features/own_kit_wait",
+      "value": 33.83715992433647
+    },
+    {
+      "path": "/business_report/features/other_kit_wait",
+      "value": 0.0
+    },
+    {
+      "path": "/business_report/features/vehicle_wait",
+      "value": 18.347756428984795
+    },
+    {
+      "path": "/business_report/features/tardiness_cost",
+      "value": 67.7875756608681
+    },
+    {
+      "path": "/business_report/features/warehouse_ratio",
+      "value": 0.5571428571428572
+    },
+    {
+      "path": "/business_report/features/trip_count",
+      "value": 20
+    },
+    {
+      "path": "/business_report/features/base_production_cost",
+      "value": 3065.3999999999996
+    },
+    {
+      "path": "/business_report/features/physical_cost",
+      "value": 7684.2690169372
+    },
+    {
+      "path": "/business_report/features/coupling_rms_hours",
+      "value": 0.6580762926193165
+    },
+    {
+      "path": "/business_report/features/coupling_max_hours",
+      "value": 2.9306353514326684
+    },
+    {
+      "path": "/business_report/features/mean_own_kit_wait_hours",
+      "value": 0.5936343846374819
+    },
+    {
+      "path": "/business_report/features/mean_other_kit_wait_hours",
+      "value": 0.0
+    },
+    {
+      "path": "/paired_reference/action",
+      "value": "keep"
+    },
+    {
+      "path": "/paired_reference/seed",
+      "value": 32003
+    },
+    {
+      "path": "/paired_reference/evaluations",
+      "value": 320
+    },
+    {
+      "path": "/paired_reference/local_qp_calls",
+      "value": 0
+    },
+    {
+      "path": "/paired_reference/score",
+      "value": 1.9631754639891477
+    },
+    {
+      "path": "/paired_reference/gap",
+      "value": 3.5227768024077317
+    },
+    {
+      "path": "/paired_reference/rms",
+      "value": 0.7593106394468138
+    },
+    {
+      "path": "/paired_reference/normalized_violation",
+      "value": 0.0
+    },
+    {
+      "path": "/paired_reference/local_valid",
+      "value": true
+    },
+    {
+      "path": "/paired_reference/error",
+      "value": null
+    },
+    {
+      "path": "/paired_reference/physical_cost",
+      "value": 7672.529153713737
+    },
+    {
+      "path": "/paired_reference/physical_feasible",
+      "value": true
+    }
+  ]
+}

@@ -1,0 +1,796 @@
+{
+  "name": "synthetic_n20_s20261017",
+  "time_unit": "hour",
+  "distance_unit": "km",
+  "data_origin": "Seeded synthetic experiment",
+  "horizon": 60,
+  "depot": [
+    0,
+    0
+  ],
+  "warehouse_capacity": 70,
+  "storage_cost_per_line_hour": 30,
+  "time_scale": 16.0,
+  "cost_scale": 4000,
+  "orders": [
+    {
+      "id": "O001",
+      "release": 0,
+      "due": 10.095,
+      "penalty_per_unit_hour": 40,
+      "location": [
+        14.95,
+        -1.32
+      ],
+      "quantities": {
+        "water": 4,
+        "oil": 0,
+        "powder": 3
+      }
+    },
+    {
+      "id": "O002",
+      "release": 2,
+      "due": 15.715,
+      "penalty_per_unit_hour": 60,
+      "location": [
+        -2.74,
+        15.97
+      ],
+      "quantities": {
+        "water": 1,
+        "oil": 2,
+        "powder": 3
+      }
+    },
+    {
+      "id": "O003",
+      "release": 2,
+      "due": 12.206,
+      "penalty_per_unit_hour": 60,
+      "location": [
+        -21.36,
+        3.13
+      ],
+      "quantities": {
+        "water": 2,
+        "oil": 1,
+        "powder": 3
+      }
+    },
+    {
+      "id": "O004",
+      "release": 2,
+      "due": 17.677,
+      "penalty_per_unit_hour": 40,
+      "location": [
+        -1.41,
+        -22.35
+      ],
+      "quantities": {
+        "water": 2,
+        "oil": 3,
+        "powder": 3
+      }
+    },
+    {
+      "id": "O005",
+      "release": 0,
+      "due": 18.532,
+      "penalty_per_unit_hour": 40,
+      "location": [
+        10.2,
+        -0.55
+      ],
+      "quantities": {
+        "water": 2,
+        "oil": 3,
+        "powder": 4
+      }
+    },
+    {
+      "id": "O006",
+      "release": 0,
+      "due": 19.705,
+      "penalty_per_unit_hour": 40,
+      "location": [
+        -0.65,
+        12.89
+      ],
+      "quantities": {
+        "water": 4,
+        "oil": 4,
+        "powder": 4
+      }
+    },
+    {
+      "id": "O007",
+      "release": 0,
+      "due": 20.794,
+      "penalty_per_unit_hour": 60,
+      "location": [
+        -15.86,
+        0.05
+      ],
+      "quantities": {
+        "water": 3,
+        "oil": 1,
+        "powder": 3
+      }
+    },
+    {
+      "id": "O008",
+      "release": 0,
+      "due": 18.493,
+      "penalty_per_unit_hour": 40,
+      "location": [
+        -0.05,
+        -10.42
+      ],
+      "quantities": {
+        "water": 4,
+        "oil": 0,
+        "powder": 0
+      }
+    },
+    {
+      "id": "O009",
+      "release": 0,
+      "due": 18.882,
+      "penalty_per_unit_hour": 60,
+      "location": [
+        16.57,
+        -2.86
+      ],
+      "quantities": {
+        "water": 2,
+        "oil": 4,
+        "powder": 1
+      }
+    },
+    {
+      "id": "O010",
+      "release": 0,
+      "due": 22.599,
+      "penalty_per_unit_hour": 20,
+      "location": [
+        1.3,
+        15.97
+      ],
+      "quantities": {
+        "water": 0,
+        "oil": 0,
+        "powder": 2
+      }
+    },
+    {
+      "id": "O011",
+      "release": 2,
+      "due": 23.545,
+      "penalty_per_unit_hour": 40,
+      "location": [
+        -9.95,
+        -0.31
+      ],
+      "quantities": {
+        "water": 0,
+        "oil": 3,
+        "powder": 3
+      }
+    },
+    {
+      "id": "O012",
+      "release": 2,
+      "due": 24.735,
+      "penalty_per_unit_hour": 60,
+      "location": [
+        0.98,
+        -8.27
+      ],
+      "quantities": {
+        "water": 3,
+        "oil": 3,
+        "powder": 1
+      }
+    },
+    {
+      "id": "O013",
+      "release": 0,
+      "due": 25.363,
+      "penalty_per_unit_hour": 60,
+      "location": [
+        10.2,
+        -1.13
+      ],
+      "quantities": {
+        "water": 4,
+        "oil": 3,
+        "powder": 1
+      }
+    },
+    {
+      "id": "O014",
+      "release": 2,
+      "due": 28.231,
+      "penalty_per_unit_hour": 60,
+      "location": [
+        -0.84,
+        19.52
+      ],
+      "quantities": {
+        "water": 4,
+        "oil": 1,
+        "powder": 1
+      }
+    },
+    {
+      "id": "O015",
+      "release": 1,
+      "due": 24.824,
+      "penalty_per_unit_hour": 40,
+      "location": [
+        -15.59,
+        -0.27
+      ],
+      "quantities": {
+        "water": 2,
+        "oil": 1,
+        "powder": 3
+      }
+    },
+    {
+      "id": "O016",
+      "release": 2,
+      "due": 31.337,
+      "penalty_per_unit_hour": 60,
+      "location": [
+        -0.24,
+        -14.82
+      ],
+      "quantities": {
+        "water": 4,
+        "oil": 0,
+        "powder": 3
+      }
+    },
+    {
+      "id": "O017",
+      "release": 1,
+      "due": 27.962,
+      "penalty_per_unit_hour": 40,
+      "location": [
+        15.91,
+        -3.16
+      ],
+      "quantities": {
+        "water": 1,
+        "oil": 4,
+        "powder": 3
+      }
+    },
+    {
+      "id": "O018",
+      "release": 0,
+      "due": 32.153,
+      "penalty_per_unit_hour": 40,
+      "location": [
+        -0.17,
+        17.11
+      ],
+      "quantities": {
+        "water": 3,
+        "oil": 0,
+        "powder": 2
+      }
+    },
+    {
+      "id": "O019",
+      "release": 2,
+      "due": 30.767,
+      "penalty_per_unit_hour": 60,
+      "location": [
+        -9.91,
+        -0.04
+      ],
+      "quantities": {
+        "water": 4,
+        "oil": 4,
+        "powder": 4
+      }
+    },
+    {
+      "id": "O020",
+      "release": 0,
+      "due": 35.948,
+      "penalty_per_unit_hour": 40,
+      "location": [
+        1.76,
+        -23.23
+      ],
+      "quantities": {
+        "water": 4,
+        "oil": 3,
+        "powder": 4
+      }
+    }
+  ],
+  "workshops": [
+    {
+      "product": "water",
+      "stages": [
+        [
+          {
+            "id": "W_mix_small",
+            "capacity": 8,
+            "fixed_time": 1.6,
+            "unit_time": 0.0,
+            "hour_cost": 65,
+            "setup_cost": 40
+          },
+          {
+            "id": "W_mix_large",
+            "capacity": 12,
+            "fixed_time": 2.1,
+            "unit_time": 0.0,
+            "hour_cost": 50,
+            "setup_cost": 55
+          }
+        ],
+        [
+          {
+            "id": "W_fill_1",
+            "capacity": 1000,
+            "fixed_time": 0.0,
+            "unit_time": 0.12,
+            "hour_cost": 40,
+            "setup_cost": 8
+          },
+          {
+            "id": "W_fill_2",
+            "capacity": 1000,
+            "fixed_time": 0.0,
+            "unit_time": 0.09,
+            "hour_cost": 60,
+            "setup_cost": 15
+          }
+        ]
+      ]
+    },
+    {
+      "product": "oil",
+      "stages": [
+        [
+          {
+            "id": "O_mix_small",
+            "capacity": 8,
+            "fixed_time": 1.8,
+            "unit_time": 0.0,
+            "hour_cost": 65,
+            "setup_cost": 40
+          },
+          {
+            "id": "O_mix_large",
+            "capacity": 12,
+            "fixed_time": 2.3,
+            "unit_time": 0.0,
+            "hour_cost": 50,
+            "setup_cost": 55
+          }
+        ],
+        [
+          {
+            "id": "O_fill_1",
+            "capacity": 1000,
+            "fixed_time": 0.0,
+            "unit_time": 0.12,
+            "hour_cost": 40,
+            "setup_cost": 8
+          },
+          {
+            "id": "O_fill_2",
+            "capacity": 1000,
+            "fixed_time": 0.0,
+            "unit_time": 0.09,
+            "hour_cost": 60,
+            "setup_cost": 15
+          }
+        ]
+      ]
+    },
+    {
+      "product": "powder",
+      "stages": [
+        [
+          {
+            "id": "P_mix_small",
+            "capacity": 8,
+            "fixed_time": 2.0,
+            "unit_time": 0.0,
+            "hour_cost": 65,
+            "setup_cost": 40
+          },
+          {
+            "id": "P_mix_large",
+            "capacity": 12,
+            "fixed_time": 2.5,
+            "unit_time": 0.0,
+            "hour_cost": 50,
+            "setup_cost": 55
+          }
+        ],
+        [
+          {
+            "id": "P_fill_1",
+            "capacity": 1000,
+            "fixed_time": 0.0,
+            "unit_time": 0.12,
+            "hour_cost": 40,
+            "setup_cost": 8
+          },
+          {
+            "id": "P_fill_2",
+            "capacity": 1000,
+            "fixed_time": 0.0,
+            "unit_time": 0.09,
+            "hour_cost": 60,
+            "setup_cost": 15
+          }
+        ]
+      ]
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "V01",
+      "capacity": 12,
+      "speed": 20,
+      "rental_per_trip": 50,
+      "cost_per_distance": 1.2
+    },
+    {
+      "id": "V02",
+      "capacity": 12,
+      "speed": 20,
+      "rental_per_trip": 50,
+      "cost_per_distance": 1.2
+    },
+    {
+      "id": "V03",
+      "capacity": 20,
+      "speed": 25,
+      "rental_per_trip": 90,
+      "cost_per_distance": 1.0
+    }
+  ],
+  "scenario": {
+    "warehouse_ratio": 0.48,
+    "fleet_factor": 1.0,
+    "production_factor": 1.0,
+    "spatial_factor": 1.0
+  },
+  "lines": [
+    {
+      "order": 0,
+      "product": "water",
+      "quantity": 4
+    },
+    {
+      "order": 0,
+      "product": "powder",
+      "quantity": 3
+    },
+    {
+      "order": 1,
+      "product": "water",
+      "quantity": 1
+    },
+    {
+      "order": 1,
+      "product": "oil",
+      "quantity": 2
+    },
+    {
+      "order": 1,
+      "product": "powder",
+      "quantity": 3
+    },
+    {
+      "order": 2,
+      "product": "water",
+      "quantity": 2
+    },
+    {
+      "order": 2,
+      "product": "oil",
+      "quantity": 1
+    },
+    {
+      "order": 2,
+      "product": "powder",
+      "quantity": 3
+    },
+    {
+      "order": 3,
+      "product": "water",
+      "quantity": 2
+    },
+    {
+      "order": 3,
+      "product": "oil",
+      "quantity": 3
+    },
+    {
+      "order": 3,
+      "product": "powder",
+      "quantity": 3
+    },
+    {
+      "order": 4,
+      "product": "water",
+      "quantity": 2
+    },
+    {
+      "order": 4,
+      "product": "oil",
+      "quantity": 3
+    },
+    {
+      "order": 4,
+      "product": "powder",
+      "quantity": 4
+    },
+    {
+      "order": 5,
+      "product": "water",
+      "quantity": 4
+    },
+    {
+      "order": 5,
+      "product": "oil",
+      "quantity": 4
+    },
+    {
+      "order": 5,
+      "product": "powder",
+      "quantity": 4
+    },
+    {
+      "order": 6,
+      "product": "water",
+      "quantity": 3
+    },
+    {
+      "order": 6,
+      "product": "oil",
+      "quantity": 1
+    },
+    {
+      "order": 6,
+      "product": "powder",
+      "quantity": 3
+    },
+    {
+      "order": 7,
+      "product": "water",
+      "quantity": 4
+    },
+    {
+      "order": 8,
+      "product": "water",
+      "quantity": 2
+    },
+    {
+      "order": 8,
+      "product": "oil",
+      "quantity": 4
+    },
+    {
+      "order": 8,
+      "product": "powder",
+      "quantity": 1
+    },
+    {
+      "order": 9,
+      "product": "powder",
+      "quantity": 2
+    },
+    {
+      "order": 10,
+      "product": "oil",
+      "quantity": 3
+    },
+    {
+      "order": 10,
+      "product": "powder",
+      "quantity": 3
+    },
+    {
+      "order": 11,
+      "product": "water",
+      "quantity": 3
+    },
+    {
+      "order": 11,
+      "product": "oil",
+      "quantity": 3
+    },
+    {
+      "order": 11,
+      "product": "powder",
+      "quantity": 1
+    },
+    {
+      "order": 12,
+      "product": "water",
+      "quantity": 4
+    },
+    {
+      "order": 12,
+      "product": "oil",
+      "quantity": 3
+    },
+    {
+      "order": 12,
+      "product": "powder",
+      "quantity": 1
+    },
+    {
+      "order": 13,
+      "product": "water",
+      "quantity": 4
+    },
+    {
+      "order": 13,
+      "product": "oil",
+      "quantity": 1
+    },
+    {
+      "order": 13,
+      "product": "powder",
+      "quantity": 1
+    },
+    {
+      "order": 14,
+      "product": "water",
+      "quantity": 2
+    },
+    {
+      "order": 14,
+      "product": "oil",
+      "quantity": 1
+    },
+    {
+      "order": 14,
+      "product": "powder",
+      "quantity": 3
+    },
+    {
+      "order": 15,
+      "product": "water",
+      "quantity": 4
+    },
+    {
+      "order": 15,
+      "product": "powder",
+      "quantity": 3
+    },
+    {
+      "order": 16,
+      "product": "water",
+      "quantity": 1
+    },
+    {
+      "order": 16,
+      "product": "oil",
+      "quantity": 4
+    },
+    {
+      "order": 16,
+      "product": "powder",
+      "quantity": 3
+    },
+    {
+      "order": 17,
+      "product": "water",
+      "quantity": 3
+    },
+    {
+      "order": 17,
+      "product": "powder",
+      "quantity": 2
+    },
+    {
+      "order": 18,
+      "product": "water",
+      "quantity": 4
+    },
+    {
+      "order": 18,
+      "product": "oil",
+      "quantity": 4
+    },
+    {
+      "order": 18,
+      "product": "powder",
+      "quantity": 4
+    },
+    {
+      "order": 19,
+      "product": "water",
+      "quantity": 4
+    },
+    {
+      "order": 19,
+      "product": "oil",
+      "quantity": 3
+    },
+    {
+      "order": 19,
+      "product": "powder",
+      "quantity": 4
+    }
+  ],
+  "line_index": {
+    "0:water": 0,
+    "0:powder": 1,
+    "1:water": 2,
+    "1:oil": 3,
+    "1:powder": 4,
+    "2:water": 5,
+    "2:oil": 6,
+    "2:powder": 7,
+    "3:water": 8,
+    "3:oil": 9,
+    "3:powder": 10,
+    "4:water": 11,
+    "4:oil": 12,
+    "4:powder": 13,
+    "5:water": 14,
+    "5:oil": 15,
+    "5:powder": 16,
+    "6:water": 17,
+    "6:oil": 18,
+    "6:powder": 19,
+    "7:water": 20,
+    "8:water": 21,
+    "8:oil": 22,
+    "8:powder": 23,
+    "9:powder": 24,
+    "10:oil": 25,
+    "10:powder": 26,
+    "11:water": 27,
+    "11:oil": 28,
+    "11:powder": 29,
+    "12:water": 30,
+    "12:oil": 31,
+    "12:powder": 32,
+    "13:water": 33,
+    "13:oil": 34,
+    "13:powder": 35,
+    "14:water": 36,
+    "14:oil": 37,
+    "14:powder": 38,
+    "15:water": 39,
+    "15:powder": 40,
+    "16:water": 41,
+    "16:oil": 42,
+    "16:powder": 43,
+    "17:water": 44,
+    "17:powder": 45,
+    "18:water": 46,
+    "18:oil": 47,
+    "18:powder": 48,
+    "19:water": 49,
+    "19:oil": 50,
+    "19:powder": 51
+  },
+  "generation": {
+    "seed": 20261017,
+    "n_orders": 20,
+    "warehouse_ratio": 0.48,
+    "fleet_factor": 1.0,
+    "due_slack_factor": 1.0,
+    "production_factor": 1.0,
+    "spatial_factor": 1.0
+  }
+}

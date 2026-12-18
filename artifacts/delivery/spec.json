@@ -1,0 +1,7 @@
+{
+  "role": "delivery",
+  "algorithm": "ALNS",
+  "strategy": "balanced",
+  "component": "alc_llm.backend.services.DeliveryService",
+  "code_generation_mode": "trusted_adapter"
+}

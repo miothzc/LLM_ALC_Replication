@@ -1,0 +1,40 @@
+{
+  "status": "ready",
+  "supported_model": {
+    "schema": "batch_pd_v1",
+    "time_unit": "hour",
+    "distance_unit": "km",
+    "coupling_variables": [
+      "product_completion",
+      "order_pickup"
+    ],
+    "storage_basis": "line_hour",
+    "inventory_interval": "product_completion_to_order_pickup",
+    "warehouse_capacity_basis": "product_quantity",
+    "due_date_policy": "soft_tardiness",
+    "planning_horizon_policy": "production_completion_and_delivery_departure_only",
+    "order_line_policy": "indivisible_by_product",
+    "constraints": [
+      "product_line_coverage",
+      "batch_capacity",
+      "machine_eligibility",
+      "processing_duration",
+      "machine_nonoverlap",
+      "nonnegative_time",
+      "stage_precedence",
+      "release_time",
+      "production_horizon",
+      "order_integrity",
+      "delivery_order_coverage",
+      "loading_readiness",
+      "vehicle_capacity",
+      "vehicle_reuse",
+      "travel_time_consistency",
+      "delivery_departure_horizon",
+      "warehouse_capacity"
+    ]
+  },
+  "interpretation": "The business request maps directly to batch_pd_v1. Each positive order-product requirement is an indivisible production line assigned to its product workshop; lines may be grouped into batches whose membership persists across the two ordered stages. Machines are selected from stage-eligible alternatives, batch duration is fixed_time + unit_time * quantity, and production respects release times, stage precedence, batch capacity, machine non-overlap and the 60-hour production-completion horizon. Finished goods occupy warehouse capacity in product quantity from the actual product completion time until that order's pickup/departure (order_pickup). Complete-order readiness is the maximum of the order's product completion times and is only a loading prerequisite; it is not the end of inventory occupancy, and lines may wait past their own order's readiness for other orders or the assigned vehicle. Storage cost is storage_cost_per_line_hour multiplied by the sum of these line waiting times, not quantity-weighted. Deliveries use the three vehicles with given capacities, speeds, per-trip fixed costs and distance costs; each trip starts and returns to the depot, complete orders may share a trip if vehicle capacity permits, trip departure waits for all trip orders to be loading-ready, and vehicles may be reused only after returning. Customer due dates are soft tardiness penalties using penalty_per_unit_hour * total order quantity; no hard customer deadlines or customer time windows are present. Production completions and vehicle departures must meet the 60-hour horizon, while customer arrivals and vehicle returns may extend beyond it. The production and delivery subsystems share the same total operating cost and are coupled through product_completion and order_pickup.",
+  "missing_fields": [],
+  "unsupported_requirements": []
+}

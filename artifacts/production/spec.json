@@ -1,0 +1,7 @@
+{
+  "role": "production",
+  "algorithm": "GA",
+  "strategy": "balanced",
+  "component": "alc_llm.backend.services.ProductionService",
+  "code_generation_mode": "trusted_adapter"
+}

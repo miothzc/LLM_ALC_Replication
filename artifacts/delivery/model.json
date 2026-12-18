@@ -1,0 +1,40 @@
+{
+  "status": "ready",
+  "supported_model": {
+    "schema": "batch_pd_v1",
+    "time_unit": "hour",
+    "distance_unit": "km",
+    "coupling_variables": [
+      "product_completion",
+      "order_pickup"
+    ],
+    "storage_basis": "line_hour",
+    "inventory_interval": "product_completion_to_order_pickup",
+    "warehouse_capacity_basis": "product_quantity",
+    "due_date_policy": "soft_tardiness",
+    "planning_horizon_policy": "production_completion_and_delivery_departure_only",
+    "order_line_policy": "indivisible_by_product",
+    "constraints": [
+      "product_line_coverage",
+      "batch_capacity",
+      "machine_eligibility",
+      "processing_duration",
+      "machine_nonoverlap",
+      "nonnegative_time",
+      "stage_precedence",
+      "release_time",
+      "production_horizon",
+      "order_integrity",
+      "delivery_order_coverage",
+      "loading_readiness",
+      "vehicle_capacity",
+      "vehicle_reuse",
+      "travel_time_consistency",
+      "delivery_departure_horizon",
+      "warehouse_capacity"
+    ]
+  },
+  "interpretation": "The request maps to the supported batch_pd_v1 joint production-delivery model. Production is by product-specific workshops with two ordered stages, two eligible machines per stage, indivisible positive order-product lines, batch sharing by product, machine capacity, setup costs, stage precedence, release times, and non-overlapping machine use. Delivery uses three reusable vehicles with given capacities, speeds, trip fixed costs, distance costs, complete-order coverage, trip loading readiness, and customer visit sequencing. Production and delivery are coupled through product_completion and order_pickup, coordinated by ALC, with one total operating cost including machine/batch costs, delivery costs, line-hour storage, and soft tardiness. Inventory semantics: each positive order-product line occupies finished-goods storage from its actual product completion until its order_pickup trip departure; complete-order readiness is the maximum of that order's product completion times and is only a loading prerequisite, not the end of inventory occupancy. Products may continue waiting after their own order is complete if other orders in the trip or the assigned vehicle are not ready. Warehouse capacity is measured as product quantity up to 70 units, while storage cost is 30 cost units per positive order-product line per hour of waiting, summed over line waiting times and not quantity-weighted. Planning-horizon boundary: all production completions and vehicle departures must lie within the 60-hour horizon; customer arrivals and vehicle return times may extend beyond it, and customer due dates remain soft tardiness targets.",
+  "missing_fields": [],
+  "unsupported_requirements": []
+}
